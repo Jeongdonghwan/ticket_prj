@@ -1,0 +1,27 @@
+{% extends "webblog/_base.html" %}
+{% block content %}
+<article class="body">
+  <span class="eyebrow">ABOUT</span>
+  <h1>맥스페이 소개</h1>
+  <p class="lead">맥스페이는 상품권 매입 상담을 하는 업체입니다. 이 블로그의 글은 맥스페이가 씁니다.</p>
+  <h2>업체 정보</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">상호</th><td>맥스페이</td></tr>
+      <tr><th scope="row">하는 일</th><td>상품권 매입 상담(비대면)</td></tr>
+      <tr><th scope="row">상담 시간</th><td>연중무휴 09:00~24:00 (시간 외 접수는 다음 영업 시작 때 차례로 처리)</td></tr>
+      <tr><th scope="row">상담 창구</th><td><a href="{{ CHANNEL_TALK_URL }}" target="_blank" rel="noopener">채널톡 상담</a>{% if PHONE %} · 전화 <a href="tel:{{ PHONE }}">{{ PHONE }}</a>{% endif %}</td></tr>
+      <tr><th scope="row">누리집</th><td><a href="{{ MAIN }}/">{{ MAIN_LABEL }}</a></td></tr>
+    </tbody>
+  </table>
+  <h2>거래 원칙</h2>
+  <ul>
+    <li>정식 사업자 등록을 마친 업체입니다.</li>
+    <li>전자상거래법에 따라 통신판매업 신고를 했습니다.</li>
+    <li>누리집은 HTTPS 보안 연결로 상담 정보를 암호화합니다.</li>
+    <li>판매자 본인 명의 계좌로만 입금하며, 개인정보는 상담 목적 밖으로 쓰지 않습니다(<a href="{{ MAIN }}/privacy">개인정보처리방침</a>).</li>
+    <li>실제 매입가는 상담 시점 시세에 따라 달라질 수 있습니다.</li>
+  </ul>
+  {% include "webblog/_cta.html" %}
+</article>
+{% endblock %}

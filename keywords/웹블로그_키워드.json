@@ -1,0 +1,5707 @@
+[
+ {
+  "keyword": "문화상품권",
+  "volume": 85500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권",
+  "volume": 56600,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드상품권",
+  "volume": 45900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권사용처",
+  "volume": 45610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "코스트코상품권",
+  "volume": 28790,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프티콘",
+  "volume": 25400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매입",
+  "volume": 25380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권",
+  "volume": 17130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아웃백상품권",
+  "volume": 16070,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권교환",
+  "volume": 12400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권",
+  "volume": 11780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권",
+  "volume": 11550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권",
+  "volume": 11410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권",
+  "volume": 8930,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권현금화",
+  "volume": 8200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드문화상품권",
+  "volume": 7420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드5만원",
+  "volume": 7190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권",
+  "volume": 6990,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권교환",
+  "volume": 6850,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "cj상품권",
+  "volume": 6720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권",
+  "volume": 6620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권",
+  "volume": 6550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주유상품권",
+  "volume": 6520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "엔타스상품권",
+  "volume": 5900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권5만원",
+  "volume": 5890,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권매입",
+  "volume": 5590,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권현금교환",
+  "volume": 5250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권교환",
+  "volume": 4870,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온라인문화상품권",
+  "volume": 4850,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강제화상품권",
+  "volume": 4560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권사용처",
+  "volume": 4560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권모바일",
+  "volume": 4520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권현금화",
+  "volume": 4400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권사용처",
+  "volume": 4290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권3만원",
+  "volume": 4290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권",
+  "volume": 4200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권10만원",
+  "volume": 4090,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권매입",
+  "volume": 4070,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이랜드상품권",
+  "volume": 3900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권사용처",
+  "volume": 3820,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "트레이더스상품권",
+  "volume": 3800,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권교환",
+  "volume": 3350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권현금",
+  "volume": 3350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권시세",
+  "volume": 3290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전상품권",
+  "volume": 3290,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권현금화",
+  "volume": 3260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트신세계상품권",
+  "volume": 3190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권교환",
+  "volume": 3100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권현금교환",
+  "volume": 3040,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "spc상품권",
+  "volume": 2930,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀상품권",
+  "volume": 2840,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계이마트상품권",
+  "volume": 2650,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권시세",
+  "volume": 2400,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "농협상품권",
+  "volume": 2370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데모바일상품권교환",
+  "volume": 2270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일문화상품권",
+  "volume": 2170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지류상품권",
+  "volume": 2100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실상품권",
+  "volume": 2040,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권교환",
+  "volume": 1910,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권교환",
+  "volume": 1890,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권샵",
+  "volume": 1860,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대오일뱅크상품권",
+  "volume": 1860,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외식상품권",
+  "volume": 1780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬처랜드문화상품권",
+  "volume": 1750,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아상품권",
+  "volume": 1670,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데마트상품권",
+  "volume": 1660,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일신세계상품권교환",
+  "volume": 1660,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신화푸드상품권",
+  "volume": 1640,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권매입",
+  "volume": 1630,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gs칼텍스상품권",
+  "volume": 1580,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권교환처",
+  "volume": 1470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상품권",
+  "volume": 1440,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권이마트",
+  "volume": 1390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권충전",
+  "volume": 1370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "sk상품권",
+  "volume": 1370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gs상품권",
+  "volume": 1350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권10만원",
+  "volume": 1340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "sk주유상품권",
+  "volume": 1240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권모바일교환권",
+  "volume": 1140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권교환",
+  "volume": 1130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트모바일상품권",
+  "volume": 1070,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교현대백화점상품권",
+  "volume": 1060,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권현금화",
+  "volume": 1020,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권교환소",
+  "volume": 1010,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권현금화",
+  "volume": 1010,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "vip상품권",
+  "volume": 1010,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강상품권",
+  "volume": 970,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권사용처",
+  "volume": 970,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gs상품권사용처",
+  "volume": 970,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권교환",
+  "volume": 950,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권5만원",
+  "volume": 950,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드현금화",
+  "volume": 930,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드매입",
+  "volume": 920,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전상품권매입",
+  "volume": 900,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주상품권",
+  "volume": 880,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일신세계상품권",
+  "volume": 870,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성상품권",
+  "volume": 870,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드상품권매입",
+  "volume": 860,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권시세",
+  "volume": 850,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gs주유상품권",
+  "volume": 830,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대모바일상품권",
+  "volume": 810,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구신세계상품권",
+  "volume": 770,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권종류",
+  "volume": 740,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구상품권",
+  "volume": 740,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트모바일상품권교환",
+  "volume": 730,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "국민관광상품권매입",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데모바일상품권매입",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남스타필드신세계상품권",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스타벅스상품권매입",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "편의점기프티콘",
+  "volume": 710,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계지류상품권",
+  "volume": 700,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트트레이더스상품권",
+  "volume": 700,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상품권매입",
+  "volume": 690,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권온라인",
+  "volume": 680,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권현금교환",
+  "volume": 670,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구글상품권",
+  "volume": 670,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주상품권",
+  "volume": 660,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하나로마트상품권",
+  "volume": 650,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권매입",
+  "volume": 650,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권샵",
+  "volume": 640,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주상품권매입",
+  "volume": 630,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권현금",
+  "volume": 620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권교환처",
+  "volume": 620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남신세계백화점상품권교환",
+  "volume": 620,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남상품권",
+  "volume": 610,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데마트상품권교환",
+  "volume": 600,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권3만원",
+  "volume": 600,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아백화점상품권",
+  "volume": 590,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실상품권매입",
+  "volume": 590,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권현금교환",
+  "volume": 570,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권매입",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권환전",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구신세계백화점상품권",
+  "volume": 550,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남신세계상품권교환",
+  "volume": 540,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산상품권매입",
+  "volume": 520,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권매입",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권시세",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권카드결제",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권매입",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성역상품권",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안상품권매입",
+  "volume": 510,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매매",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하나투어상품권",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구신세계상품권교환",
+  "volume": 500,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산아이파크몰상품권",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아이파크몰상품권",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여행상품권",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산상품권매입",
+  "volume": 490,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강상품권사용처",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주상품권매입",
+  "volume": 480,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권매입",
+  "volume": 470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온라인상품권",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안상품권",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포상품권매입",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권핀번호",
+  "volume": 450,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강강술래상품권",
+  "volume": 450,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권50만원",
+  "volume": 450,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원상품권매입",
+  "volume": 450,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면상품권",
+  "volume": 450,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권거래소",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "압구정갤러리아상품권",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "워커힐상품권",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산상품권",
+  "volume": 430,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이랜드상품권사용처",
+  "volume": 430,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원상품권",
+  "volume": 420,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권시세",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트24상품권",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "죽전상품권",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계센텀상품권",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신라호텔상품권",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권온라인",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "cj외식상품권",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권5천원",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산상품권",
+  "volume": 390,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "지류상품권매입",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권파는곳",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권1만원",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전주상품권매입",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권현금교환",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "sk주유소상품권",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권카드결제",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "nc백화점상품권",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권사이트",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계이마트모바일상품권",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구역상품권",
+  "volume": 360,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권현금",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면상품권매입",
+  "volume": 350,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권팔기",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권선물",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드상품권현금화",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관광상품권",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권현금화",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "쿠팡이츠기프티콘",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양상품권",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구미상품권",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당상품권",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천상품권매입",
+  "volume": 340,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권교환처",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하이마트상품권",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남상품권",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남역상품권",
+  "volume": 330,
+  "region": "강남역",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실롯데상품권",
+  "volume": 330,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "ak상품권",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트기프티콘",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원역상품권",
+  "volume": 320,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권현금교환",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "긴자상품권",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주신세계상품권",
+  "volume": 310,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권매입",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권2만원",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권봉투",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부상품권매입",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권현금화",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산상품권매입",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권기프티콘",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남상품권",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "재래시장상품권",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권할부",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권현금화",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권교환",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강제화상품권매입",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카카오톡상품권",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권선물",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부상품권",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전신세계상품권",
+  "volume": 280,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀신세계상품권",
+  "volume": 275,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데호텔상품권",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권30만원",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권10만원권",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카스상품권",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권키오스크",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택상품권",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권파는곳",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농협상품권교환",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권결제",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우설화상품권",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권매입시세",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남역상품권매입",
+  "volume": 260,
+  "region": "강남역",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천상품권",
+  "volume": 260,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원상품권매입",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄상품권매입",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남신세계상품권",
+  "volume": 250,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고속터미널상품권",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교백화점상품권",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택상품권매입",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권현금화",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매입시세",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권시세",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권현금",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농협상품권매입",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "ak플라자상품권",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하나투어여행상품권",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권카드결제",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산상품권매입",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권현금",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권카드결제",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에스오일상품권",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "반월당상품권",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울상품권",
+  "volume": 230,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "골프문화상품권",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산상품권교환",
+  "volume": 230,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데모바일상품권현금화",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권현금화",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남스타필드상품권",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실상품권교환",
+  "volume": 220,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천상품권",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대상품권매입",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권시세",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드상품권교환",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권팔기",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로상품권",
+  "volume": 210,
+  "region": "종로",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권5천원",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점모바일상품권",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일기프티콘",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구신세계상품권매입",
+  "volume": 210,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "네이버포인트기프티콘",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권매입",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "호텔상품권",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "순천상품권",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주상품권",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원상품권",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교현대상품권",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "압구정현대백화점상품권",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동신세계상품권",
+  "volume": 200,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남스타필드상품권교환",
+  "volume": 195,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계10만원상품권",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원역상품권매입",
+  "volume": 190,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권교환",
+  "volume": 190,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권환전",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권현금화",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gs칼텍스주유상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "게임문화상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "lf상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계온라인상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "해운대상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김해상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포항상품권",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전상품권교환",
+  "volume": 180,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권환불",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "한화리조트상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농산물상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트24기프티콘",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남상품권매입",
+  "volume": 170,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장안동상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산신세계상품권",
+  "volume": 170,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권100만원",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교역상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스타벅스지류상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도상품권",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원상품권",
+  "volume": 170,
+  "region": "노원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매입처",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권파는곳",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대상품권교환",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베스타뷔페상품권",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농협사랑상품권",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권5000원",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계몰상품권",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구현대상품권",
+  "volume": 160,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드만원",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐상품권",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주신세계상품권매입",
+  "volume": 160,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권현금",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신촌상품권매입",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권사는곳",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "뉴코아상품권",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모두투어상품권",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광교갤러리아상품권",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "5만원상품권",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드모바일",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남신세계백화점상품권",
+  "volume": 150,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남상품권매입",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주신세계백화점상품권",
+  "volume": 150,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전신세계상품권매입",
+  "volume": 150,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원상품권매입",
+  "volume": 150,
+  "region": "노원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구신세계상품권",
+  "volume": 145,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아상품권교환",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카드상품권",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권카드",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권사는곳",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구두상품권",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권5만원권",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매장",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구현대백화점상품권",
+  "volume": 140,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구종로상품권",
+  "volume": 140,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권온라인",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나누리상품권",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강릉상품권",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양상품권매입",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산상품권매입",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주상품권매입",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "익산상품권매입",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온더보더상품권",
+  "volume": 135,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권현금교환",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권한도",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구백화점상품권",
+  "volume": 130,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권수수료",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "엘칸토상품권",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구코스트코상품권",
+  "volume": 130,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권추천",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산상품권",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포상품권",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당상품권매입",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구더현대상품권",
+  "volume": 125,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부평상품권",
+  "volume": 125,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매입업체",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아이템매니아마일리지상품권",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권현금",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권싸게사는법",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대모바일상품권교환",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신촌상품권",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권5만원권",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종이상품권",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프티콘싸게",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권거래소",
+  "volume": 120,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권50만원",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마산상품권매입",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아산상품권매입",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포상품권시세",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강상품권시세",
+  "volume": 115,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "ak백화점상품권",
+  "volume": 115,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주신세계상품권교환",
+  "volume": 115,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면상품권교환",
+  "volume": 115,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권현금교환",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아이템매니아상품권",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강제화상품권시세",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권시세",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남상품권매입",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "국민관광상품권현금화",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "cj통합상품권",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "법인카드상품권",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아상품권시세",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권현금",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상품권교환소",
+  "volume": 110,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양산상품권",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주상품권교환",
+  "volume": 110,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데마트모바일상품권교환",
+  "volume": 105,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고속터미널상품권매입",
+  "volume": 105,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원롯데백화점상품권",
+  "volume": 105,
+  "region": "노원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프트상품권",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권거래",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아이파크상품권",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점무역센터상품권",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상품권교환",
+  "volume": 100,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일이마트상품권",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "반포상품권",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울상품권매입",
+  "volume": 100,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍대상품권매입",
+  "volume": 100,
+  "region": "홍대",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계이마트상품권모바일",
+  "volume": 95,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권카드할부",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권교환처",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "티켓링크상품권",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권사이트",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권모바일",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실역상품권매입",
+  "volume": 90,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원스토어상품권",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산상품권",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천상품권",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주상품권교환",
+  "volume": 90,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동백화점상품권",
+  "volume": 90,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면롯데상품권",
+  "volume": 90,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계기프티콘",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계센텀시티상품권",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당진상품권",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주롯데백화점상품권",
+  "volume": 85,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "지류상품권현금화",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울역상품권매입",
+  "volume": 85,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권카드",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권몰",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권싸게사는법",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매입사이트",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권결제",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권모바일교환권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일백화점상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농협상품권현금화",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "본수원갈비상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "죽전신세계상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "별풍선상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권1만원권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "게임상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제천상품권",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실백화점상품권",
+  "volume": 80,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀상품권매입",
+  "volume": 80,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강상품권매입",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "티머니상품권",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "압구정현대상품권",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동신세계상품권매입",
+  "volume": 75,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권현금",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권싸게사는곳",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스마트문화상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권매입처",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에쓰오일상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대백상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권카드결제",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권이마트",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "3만원상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "법인상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점무역센터점상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실상품권시세",
+  "volume": 70,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "n페이상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권선물",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "통합상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "블랙야크상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미아사거리상품권",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권팔때",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권신세계",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고속터미널신세계상품권",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산신세계상품권매입",
+  "volume": 65,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주신세계상품권",
+  "volume": 65,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아상품권매입",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권현금교환",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대모바일상품권매입",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권가격",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권할부결제",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권가격",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성물산상품권",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농협상품권현금교환",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농수산물상품권",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스타벅스상품권현금화",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "디지털상품권",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프티콘싸게사는법",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권교환소",
+  "volume": 60,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "스타벅스종이상품권",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "티켓나라상품권",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택상품권교환",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매매업",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지류상품권현금교환",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동롯데상품권",
+  "volume": 60,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대상품권현금화",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하나투어상품권매입",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매도",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미사상품권",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프티쇼이마트상품권",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트10만원상품권",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주상품권",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "매일상품권",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오창상품권",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산상품권교환",
+  "volume": 55,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천신세계상품권매입",
+  "volume": 55,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울역상품권",
+  "volume": 55,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀상품권교환",
+  "volume": 55,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권싸게",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권싸게사는법",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데관광상품권",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "코엑스현대백화점상품권",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권환전소",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신라갈비상품권",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권핀번호",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트모바일상품권매입",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권모바일",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권선물",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권5만원",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권선물",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성역상품권매입",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남역상품권교환",
+  "volume": 50,
+  "region": "강남역",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권1만원권",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "음식점상품권",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로상품권매입",
+  "volume": 50,
+  "region": "종로",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교상품권교환",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "spc상품권매입",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권사업",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지류상품권교환",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권할부",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권매매",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대상품권현금",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "e마트상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "cj상품권매입",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "국민관광상품권현금",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일신세계상품권매입",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에스오일모바일상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대치동상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원상품권교환",
+  "volume": 45,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구신세계백화점상품권",
+  "volume": 45,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구역신세계상품권",
+  "volume": 45,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "명품상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권10만원",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구롯데백화점상품권",
+  "volume": 45,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정읍상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아모바일상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "애경상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산상품권교환",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오케이상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광천동상품권",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "soil상품권",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권싸게사는법",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권싸게",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대상품권현금교환",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "sk상품권매입",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권티켓",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점상품권교환처",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "sk상품권온라인",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권선물",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권선물하기",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권법인카드",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산롯데상품권",
+  "volume": 40,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산상품권시세",
+  "volume": 40,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍대상품권",
+  "volume": 40,
+  "region": "홍대",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권발송",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권싸게",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권선물",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권팔기",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권고가매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "국민관광상품권교환",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주유상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권매입하는곳",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이랜드상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대오일뱅크주유상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대상품권시세",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카드결제상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트모바일상품권현금화",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권카드결제",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권선물추천",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권5만원",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권기프티콘",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당역상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당역상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남상품권교환",
+  "volume": 35,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "압구정갤러리아백화점상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "증평상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "칠곡상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고성상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마산상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "ak상품권매입",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전백화점상품권",
+  "volume": 35,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천백화점상품권",
+  "volume": 35,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천롯데상품권",
+  "volume": 35,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원신세계상품권",
+  "volume": 35,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원신세계상품권매입",
+  "volume": 35,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권소액",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권모바일결제",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동롯데상품권매입",
+  "volume": 35,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남신세계상품권매입",
+  "volume": 35,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신도림상품권",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구상품권매입",
+  "volume": 35,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀신세계상품권매입",
+  "volume": 35,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권매매",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권샵",
+  "volume": 30,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트모바일상품권현금교환",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권배달",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권기프티콘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프티콘상품권",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권10만원",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일컬쳐랜드",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "역삼역상품권",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대명상품권",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권창업",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천상품권교환",
+  "volume": 30,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주백화점상품권",
+  "volume": 30,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권현금교환소",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권삽니다",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권싸게파는곳",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드현금교환",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강구두상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권팔기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권도매",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권모바일",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권가격비교",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권팔기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점상품권싸게사는법",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권매매",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권교환소",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권싸게사는법",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "sk상품권현금화",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제일모직상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드문화상품권매입",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아백화점상품권교환",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대모바일상품권현금화",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드문화상품권현금화",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권환전",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현금상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남시상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남신세계상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대무역상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권10만원권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권쇼핑몰",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롤상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권선물",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "spc상품권현금화",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아웃백상품권매입",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원갤러리아상품권",
+  "volume": 25,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상품권현금교환",
+  "volume": 25,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권대구",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권싸게파는곳",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점기프티콘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권발송",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "삼성역상품권교환",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실역상품권교환",
+  "volume": 25,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실신세계상품권",
+  "volume": 25,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남상품권환전",
+  "volume": 25,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고속터미널상품권교환",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권기프티콘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드법인몰",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울신세계상품권",
+  "volume": 25,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울상품권교환",
+  "volume": 25,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문정동상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구상품권",
+  "volume": 25,
+  "region": "노원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구상품권매입",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울상품권교환소",
+  "volume": 25,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구상품권매입",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "압구정현대백화점상품권교환",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍천상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주연상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대명리조트상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "gs상품권매입",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전상품권시세",
+  "volume": 25,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산백화점상품권",
+  "volume": 25,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천신세계상품권",
+  "volume": 25,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천상품권거래소",
+  "volume": 25,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포백화점상품권",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포신세계상품권매입",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로3가상품권",
+  "volume": 25,
+  "region": "종로",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남상품권시세",
+  "volume": 25,
+  "region": "강남",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실롯데상품권매입",
+  "volume": 25,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀상품권시세",
+  "volume": 25,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "비즈상품권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모두투어여행상품권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홈플러스모바일상품권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여행사상품권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권법인카드",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대백화점기프티콘",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권2만원권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권발행",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권3만원권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권3만원",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하얏트호텔상품권",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일문화상품권현금화",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온라인문화상품권충전",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강제화상품권현금",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권파는곳",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권되팔기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권다날",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여행상품권매입",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권환전",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권매매",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권교환소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "국민관광상품권현금교환",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "국민관광상품권시세",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온라인상품권현금화",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강제화상품권교환",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홈플러스상품권교환",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "cu모바일상품권매입",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아상품권현금교환",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "갤러리아상품권현금화",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권계좌이체",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권싸게사기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주유상품권현금화",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남상품권교환",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남코스트코상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "금강제화상품권현금화",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권거래소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "코스트코상품권매입",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권삽니다",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "선릉역상품권매입",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권5",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권할부결제",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "ssg기프티콘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데백화점기프티콘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데마트상품권현금화",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데마트상품권현금교환",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데jtb상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권발송",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트3만원상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권카드결제",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이마트상품권파는곳",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권대구",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일상품권종류",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권샵",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권보내기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권싸게사는방법",
+  "volume": 15,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권회사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계모바일상품권선물하기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권비즈",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계상품권5천원권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권모바일",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "생일상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "선물용상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기업모바일상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권기프티콘",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문자상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "b2b상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기프티상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일신세계백화점상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권10000원",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권모바일결제",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컬쳐랜드모바일결제",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기업상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "교대역상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "롯데상품권싸게",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권2만원권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상품권쿠폰",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외식문화상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권이벤트",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모바일외식상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "만원상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신세계백화점상품권싸게사는법",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울신세계상품권매입",
+  "volume": 15,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실상품권샵",
+  "volume": 15,
+  "region": "잠실",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천호동상품권매입",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동백화점상품권시세",
+  "volume": 15,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사당상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초구상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울백화점상품권",
+  "volume": 15,
+  "region": "서울",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구롯데상품권매입",
+  "volume": 15,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구백화점상품권매입",
+  "volume": 15,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상품권시세",
+  "volume": 15,
+  "region": "대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점상품권봉투",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송탄상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아웃도어상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "향남상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주백화점상품권",
+  "volume": 15,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산롯데상품권매입",
+  "volume": 15,
+  "region": "부산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주롯데상품권",
+  "volume": 15,
+  "region": "광주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천백화점상품권매입",
+  "volume": 15,
+  "region": "인천",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원롯데상품권",
+  "volume": 15,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원백화점상품권",
+  "volume": 15,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원상품권시세",
+  "volume": 15,
+  "region": "수원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산신세계상품권",
+  "volume": 15,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "문화상품권소액",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산롯데상품권",
+  "volume": 15,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산롯데상품권매입",
+  "volume": 15,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산백화점상품권",
+  "volume": 15,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산백화점상품권매입",
+  "volume": 15,
+  "region": "울산",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주롯데상품권",
+  "volume": 15,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주신세계상품권매입",
+  "volume": 15,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주상품권현금화",
+  "volume": 15,
+  "region": "청주",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원상품권교환",
+  "volume": 15,
+  "region": "노원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "명동상품권매매",
+  "volume": 15,
+  "region": "명동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아리아뷔페상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종각상품권",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남역신세계상품권",
+  "volume": 15,
+  "region": "강남역",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로신세계상품권",
+  "volume": 15,
+  "region": "종로",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로상품권시세",
+  "volume": 15,
+  "region": "종로",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원롯데상품권",
+  "volume": 15,
+  "region": "노원",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍대상품권교환",
+  "volume": 15,
+  "region": "홍대",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대구상품권교환",
+  "volume": 15,
+  "region": "동대구",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면신세계상품권",
+  "volume": 15,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면롯데상품권매입",
+  "volume": 15,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면백화점상품권",
+  "volume": 15,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면백화점상품권매입",
+  "volume": 15,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서면상품권시세",
+  "volume": 15,
+  "region": "서면",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀롯데상품권",
+  "volume": 15,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "센텀백화점상품권",
+  "volume": 15,
+  "region": "센텀",
+  "track": "클릭",
+  "status": "pending"
+ }
+]

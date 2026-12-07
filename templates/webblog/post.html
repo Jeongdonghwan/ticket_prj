@@ -1,0 +1,19 @@
+{% extends "webblog/_base.html" %}
+{% block content %}
+<article class="body">
+  <span class="eyebrow">{{ post.region or '상품권 매입' }}</span>
+  <h1>{{ post.title }}</h1>
+  <p class="meta"><span>작성 맥스페이</span><span>작성일 <time datetime="{{ post.date }}">{{ post.date }}</time></span>{% if post.updated and post.updated != post.date %}<span>수정일 <time datetime="{{ post.updated }}">{{ post.updated }}</time></span>{% endif %}</p>
+  <img class="cover" src="/og/blog-{{ post.slug }}.jpg" alt="{{ og_image_alt }}" width="1200" height="630">
+  <div class="cta-in"><p>내 상품권 시세가 궁금하면 바로 물어보세요</p><a class="btn" href="{{ CHANNEL_TALK_URL }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>채널톡 상담</a>{% if PHONE %}<a class="btn" href="tel:{{ PHONE }}"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{ PHONE }}</a>{% endif %}</div>
+  {{ body_html }}
+  {% if related %}
+  <h2>같이 읽으면 좋은 글</h2>
+  <ul class="rel">
+    {% for r in related %}<li><a href="/blog/{{ r.slug }}/">{{ r.title }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
+  <p style="margin-top:14px"><a href="/blog/">전체 글 보기</a> · <a href="{{ MAIN }}/">맥스페이 홈에서 상담하기</a></p>
+  {% include "webblog/_cta.html" %}
+</article>
+{% endblock %}

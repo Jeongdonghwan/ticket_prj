@@ -1,0 +1,12 @@
+<ul class="posts">
+  {% for p in posts %}
+  <li>
+    <a href="/blog/{{ p.slug }}/" tabindex="-1" aria-hidden="true"><img src="/og/blog-{{ p.slug }}.jpg" alt="{{ p.title }}" loading="lazy" width="200" height="105"></a>
+    <div>
+      <{{ htag }}><a href="/blog/{{ p.slug }}/">{{ p.title }}</a></{{ htag }}>
+      <time datetime="{{ p.date }}">{{ p.date.replace('-', '.') }}</time>
+      <p>{{ p.description }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

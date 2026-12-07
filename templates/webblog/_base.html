@@ -1,0 +1,50 @@
+{#- 블로그 서브도메인(blog.맥스페이.com) 공통 — scripts/build_webblog.py 가 정적 HTML 로 굽는다.
+    본 사이트 링크는 MAIN 절대 주소, 블로그 안 링크는 / 로 시작. 대출 Q&A·대부업 문구는 넣지 않는다. -#}
+{% extends "_seo_base.html" %}
+{% block rss %}<link rel="alternate" type="application/rss+xml" title="맥스페이 상품권 매입 글" href="{{ BLOG }}/rss.xml">{% endblock %}
+{% block style %}
+.body table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px}
+.body th,.body td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.body th{background:var(--navy);color:#fff;font-weight:800}
+.body tbody tr:nth-child(even){background:var(--gray-l)}
+@media(max-width:560px){.body table{display:block;overflow-x:auto;white-space:nowrap}}
+.meta{font-size:13.5px;color:var(--gray);display:flex;gap:12px;flex-wrap:wrap}
+.cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;margin:16px 0 18px;display:block}
+.cta .row a.btn.alt{background:#fff;color:var(--navy)}
+.cta .row a.btn.alt:hover{background:var(--pale)}
+.posts{list-style:none;padding:0!important;margin-top:10px}
+.posts li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);margin:0!important}
+.posts img{width:200px;height:105px;object-fit:cover;margin:0;background:var(--gray-l)}
+.posts h2,.posts h3{border:0;margin:0 0 6px;padding:0;font-size:19px;line-height:1.45}
+.posts h2 a,.posts h3 a{text-decoration:none;color:var(--navy)}
+.posts h2 a:hover,.posts h3 a:hover{color:var(--deep)}
+.posts time{font-size:13px;color:var(--gray)}
+.posts p{margin:6px 0 0;font-size:15px;color:#4A5568}
+@media(max-width:560px){.posts li{grid-template-columns:1fr}.posts img{width:100%;height:auto;aspect-ratio:1200/630}}
+{% block page_style %}{% endblock %}
+{% endblock %}
+{% block header %}<header class="top">
+  <div class="in">
+    <a class="logo" href="/"><img src="/static/img/logo-m.png" alt="맥스페이 로고" width="28" height="28">MAX <span>PAY</span></a>
+    <nav aria-label="주 메뉴">
+      <a href="/"{% if section == 'home' %} aria-current="page"{% endif %}>글 홈</a>
+      <a href="/blog/"{% if section == 'blog' %} aria-current="page"{% endif %}>전체 글</a>
+      <a href="/about/"{% if section == 'about' %} aria-current="page"{% endif %}>맥스페이 소개</a>
+      <a href="{{ MAIN }}/">맥스페이 홈</a>
+    </nav>
+    <a class="btn" href="{{ CHANNEL_TALK_URL }}" target="_blank" rel="noopener">상담하기</a>
+  </div>
+</header>{% endblock %}
+{% block footer %}<footer>
+  <div class="wrap">
+    <p><strong>맥스페이</strong> · 상품권 매입 상담 연중무휴 09:00~24:00 · <a href="{{ CHANNEL_TALK_URL }}" target="_blank" rel="noopener">채널톡 상담</a>{% if PHONE %} · <a href="tel:{{ PHONE }}">{{ PHONE }}</a>{% endif %}</p>
+    <div class="flinks">
+      <a href="{{ MAIN }}/">맥스페이 홈</a>
+      <a href="/blog/">전체 글</a>
+      <a href="/about/">맥스페이 소개</a>
+      <a href="/rss.xml">RSS</a>
+      <a href="{{ MAIN }}/privacy">개인정보처리방침</a>
+    </div>
+    <p style="margin-top:12px">© 2026 맥스페이. All rights reserved.</p>
+  </div>
+</footer>{% endblock %}

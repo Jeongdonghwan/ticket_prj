@@ -1,0 +1,43 @@
+{% extends "webblog/_base.html" %}
+{% block page_style %}
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .in{max-width:1040px;margin:0 auto;padding:44px 20px 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.hero h1{color:#fff;margin:10px 0 14px;font-size:clamp(28px,4.4vw,42px)}
+.hero h1 span{color:#8FB6FF}
+.hero p{color:#C9D5EE;font-size:16px;max-width:30em}
+.hero .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero .btn.alt{background:#fff;color:var(--navy)}
+.hero .eyebrow{color:#8FB6FF;border-color:#8FB6FF}
+.hero img{width:100%;height:auto;display:block;border-radius:2px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(-1.5deg);transition:transform .4s}
+.hero img:hover{transform:rotate(0)}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr;padding:24px 20px 34px;gap:22px}.hero figure{order:-1}}
+.more{display:inline-block;margin-top:18px;font-weight:800;color:var(--deep);text-decoration:none;border-bottom:2px solid var(--main)}
+{% endblock %}
+{% block hero %}<section class="hero" aria-labelledby="hero-title">
+  <div class="in">
+    <div>
+      <span class="eyebrow">MAXPAY</span>
+      <h1 id="hero-title">맥스페이 블로그,<br><span>상품권 팔기 전에 읽는 글</span></h1>
+      <p>신세계상품권·롯데상품권·백화점상품권을 팔기 전에 확인할 것, 시세 보는 법, 정상 매입과 위험한 거래를 구별하는 기준을 씁니다.</p>
+      <div class="row">
+        <a class="btn alt" href="{{ CHANNEL_TALK_URL }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>채널톡 상담</a>
+        {% if PHONE %}<a class="btn ghost" href="tel:{{ PHONE }}"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화 {{ PHONE }}</a>{% endif %}
+        <a class="btn ghost" href="/blog/">전체 글 보기</a>
+      </div>
+    </div>
+    <figure><img src="/static/img/hero-maxpay.jpg" alt="맥스페이 상품권 매입" width="1280" height="853"></figure>
+  </div>
+</section>{% endblock %}
+{% block main_attrs %} data-webblog-home{% endblock %}
+{% block content %}
+<div class="body">
+  <h2>최신 블로그</h2>
+  {% if posts %}
+  {% set htag = 'h3' %}{% include "webblog/_list.html" %}
+  <a class="more" href="/blog/">전체 글 보기</a>
+  {% else %}
+  <p>첫 글을 준비하고 있습니다. 그동안 <a href="{{ MAIN }}/">맥스페이 홈</a>에서 상담을 받을 수 있습니다.</p>
+  {% endif %}
+  {% include "webblog/_cta.html" %}
+</div>
+{% endblock %}

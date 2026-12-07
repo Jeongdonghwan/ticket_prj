@@ -1,0 +1,10 @@
+{% extends "webblog/_base.html" %}
+{% block content %}
+<div class="body">
+  <span class="eyebrow">ALL POSTS</span>
+  <h1>상품권 매입 전체 글</h1>
+  <p class="lead">신세계상품권·롯데상품권·백화점상품권·문화상품권을 팔기 전에 확인할 것과 지역별 백화점 상품권 이야기를 모았습니다.</p>
+  {% if posts %}{% set htag = 'h2' %}{% include "webblog/_list.html" %}{% else %}<p>아직 공개된 글이 없습니다.</p>{% endif %}
+  {% include "webblog/_cta.html" %}
+</div>
+{% endblock %}

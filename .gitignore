@@ -14,3 +14,6 @@ venv/
 # 블로그 업로드 이미지 (서버에만 존재)
 static/uploads/*
 !static/uploads/.gitkeep
+
+# 블로그 서브도메인 빌드 결과 (scripts/deploy_blog.sh → deploy-blog 브랜치)
+out_blog/
