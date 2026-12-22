@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blog.xn--b02b03nv4dg7o.com/sitemap.xml
